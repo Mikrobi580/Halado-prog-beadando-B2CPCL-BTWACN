@@ -1,0 +1,17 @@
+# Python 3.10–3.11 ajánlott (a coqui-tts miatt)
+numpy<2.0
+torch>=2.1,<2.9
+torchaudio>=2.1,<2.9   # 2.9-től a mentés torchcodec-et kér, ami a Demucst elrontja
+soundfile
+yt-dlp
+demucs==4.0.1
+faster-whisper>=1.0
+coqui-tts>=0.24        # XTTS-v2 (tud magyarul)
+transformers>=5.18,<5.24  # 5.24-től "cache" a paraméter neve, a coqui-tts XTTS-e ezt még nem kezeli; NLLB tartalék fordító
+sentencepiece
+anthropic              # opcionális: LLM fordítás
+openai                 # opcionális: LLM fordítás
+gradio>=4.0
+jiwer                  # kiértékelés (WER)
+pytest
+six                    # egyes függőségek nem húzzák be maguktól
